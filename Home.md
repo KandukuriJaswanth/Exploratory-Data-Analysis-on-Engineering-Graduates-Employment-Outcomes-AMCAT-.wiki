@@ -1,17 +1,10 @@
 Welcome to the Exploratory-Data-Analysis-on-Engineering-Graduates-Employment-Outcomes-AMCAT- wiki!
 ![](https://pbs.twimg.com/profile_images/923064736127770624/RgGeoyIc_400x400.jpg)
 
-This analysis offers a detailed exploration of AMCAT data, focusing on employment trends among engineering graduates. By employing exploratory data analysis (EDA), statistical methods, and visualization techniques, we extract meaningful insights into graduate employability, skill gaps, and industry readiness.
+The AMCAT (Aspiring Minds Computer Adaptive Test) is a widely recognized assessment tool used by companies to evaluate candidates' employability across various domains, including quantitative aptitude, logical reasoning, verbal ability, and technical skills. My project,  conducts an in-depth analysis of AMCAT data to extract meaningful insights, helping students, educators, and recruiters understand performance trends and key factors influencing scores.
 
-The study delves into key factors such as aptitude, technical proficiency, salary distributions, and industry demand, enabling a data-driven approach to assessing job readiness. Through data preprocessing, outlier detection using the Interquartile Range (IQR) method, and correlation analysis, we identify significant patterns that impact employment outcomes. The findings reveal the critical influence of logical reasoning, quantitative aptitude, and domain-specific skills on overall AMCAT performance.
+The study begins with data preprocessing, addressing missing values, data type conversions, and consistency checks to ensure a clean dataset. Following this, exploratory data analysis (EDA) examines score distributions, skill correlations, and candidate performance trends. A critical aspect of the analysis is outlier detection using the Interquartile Range (IQR) method, identifying extreme scores that could distort overall assessments. Seaborn boxplots effectively visualize these outliers, facilitating better interpretation of performance variations.
 
-This resource serves as a valuable tool for students, educators, and recruiters, offering actionable insights to refine career preparation strategies, training programs, and hiring processes. Students can leverage these findings to focus on weaker skill areas and enhance their employability, while recruiters and academic institutions can use the data to improve assessment frameworks and tailor training initiatives.
+Additionally, the project explores correlations between different skill sets, revealing how proficiency in one area influences overall AMCAT scores. These insights enable students to refine their preparation strategies, focusing on weaker skill areas, while recruiters can enhance candidate evaluation processes for improved hiring decisions.
 
-Future research integrating machine learning techniques can further enhance predictive models for performance forecasting and personalized recommendations, making AMCAT preparation more effective and strategic for aspiring professionals.
-
-
-
-
-
-
-
+AMCAT.ipynb serves as a data-driven guide for understanding AMCAT performance trends, optimizing exam preparation, and improving recruitment strategies. Future enhancements may include machine learning models for predictive analytics, offering personalized recommendations for skill development. Ultimately, this analysis helps bridge the gap between academic learning and industry expectations, making job seekers more competitive in the market.
